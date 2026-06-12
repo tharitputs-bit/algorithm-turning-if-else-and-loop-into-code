@@ -7,6 +7,15 @@
 
 // Start coding here
 
+function sumPositiveNumbers(numbers){
+    let sumTotal = 0;
+    for (let i=0; i<numbers.length; i++){
+       if(numbers[i]>0){
+        sumTotal += numbers[i]
+       } 
+    }
+    return sumTotal
+}
 const numbers1 = [3, -5, 10, 12, -7, 0, 8, 2];
 console.log(sumPositiveNumbers(numbers1)); // 35
 

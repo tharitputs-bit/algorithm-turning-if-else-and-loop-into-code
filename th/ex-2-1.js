@@ -7,7 +7,20 @@
 */
 
 // Start coding here
+function countDogByBreed(breedArray){
+  let dogFrequency = {};
 
+  for (let breed of breedArray){
+    //console.log(breed);
+    if(dogFrequency[breed]){
+      dogFrequency[breed]++;
+    }else{
+      dogFrequency[breed] = 1;
+    }
+  }
+  return dogFrequency;
+  
+}
 const breedArray1 = [
     "Beagle",
     "Labrador Retriever",
